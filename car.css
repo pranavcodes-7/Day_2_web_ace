@@ -1,23 +1,32 @@
 /* CSS Variables */
 
 :root {
-    --primary: #182536;
-    --secondary: #EFA34A;
-    --background: #F8F7F2;
-    --white: #FFFFFF;
-    --text: #333333;
+    --primary: #102923;
+    --secondary: #23483E;
+    --gold: #C8AA76;
+    --ivory: #F8F5ED;
+    --white: #FFFEFA;
+    --text: #303832;
+    --heading: 'Playfair Display', Georgia, serif;
+    --font: 'Montserrat', Arial, sans-serif;
 }
+
+/* General Styling */
 
 * {
     box-sizing: border-box;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
     margin: 0;
     padding: 0;
-    font-family: Arial, sans-serif;
-    background-color: var(--background);
+    background-color: var(--ivory);
     color: var(--text);
+    font-family: var(--font);
 }
 
 /* Header */
@@ -27,85 +36,111 @@ header {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 20px 8%;
+    padding: 22px 8%;
+    border-bottom: 1px solid var(--gold);
 }
 
 header h1 {
-    color: var(--secondary);
+    font-family: var(--heading);
+    color: var(--gold);
+    font-size: 34px;
+    font-weight: 500;
+    letter-spacing: 2px;
     margin: 0;
 }
 
 nav {
     display: flex;
-    gap: 25px;
+    gap: 35px;
 }
 
 nav a {
-    color: var(--white);
+    color: var(--ivory);
     text-decoration: none;
+    font-size: 13px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    transition: 0.3s;
 }
 
 nav a:hover {
-    color: var(--secondary);
+    color: var(--gold);
 }
 
 /* Home Section */
 
 .hero {
     background-color: var(--primary);
+
     background-image:
-        linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+        linear-gradient(rgba(10, 32, 27, 0.65),
+            rgba(10, 32, 27, 0.75)),
         url("https://images.unsplash.com/photo-1651592598011-e2d13c0f5050?w=1600");
 
     background-size: cover;
     background-position: center;
-    color: var(--white);
+    color: var(--ivory);
     text-align: center;
-    padding: 150px 20px;
+    padding: 170px 20px;
 }
 
 .hero h2 {
-    font-size: 48px;
-    margin-bottom: 15px;
+    font-family: var(--heading);
+    font-size: 58px;
+    font-weight: 500;
+    color: var(--ivory);
+    margin: 0 0 20px;
 }
 
 .hero p {
-    font-size: 18px;
-    margin-bottom: 35px;
+    font-size: 16px;
+    letter-spacing: 1px;
+    line-height: 1.8;
+    margin-bottom: 40px;
 }
 
 .btn {
     display: inline-block;
-    background-color: var(--secondary);
+    background-color: var(--gold);
     color: var(--primary);
-    padding: 15px 28px;
-    border-radius: 6px;
+    padding: 16px 32px;
     text-decoration: none;
-    font-weight: bold;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    border: 1px solid var(--gold);
+    transition: 0.3s;
 }
 
 .btn:hover {
-    background-color: var(--white);
+    background-color: transparent;
+    color: var(--ivory);
 }
 
-/* Services */
+/* Services Section */
 
 section {
-    padding: 50px 8%;
+    padding: 70px 8%;
 }
 
 h2 {
+    font-family: var(--heading);
+    font-size: 40px;
+    font-weight: 500;
+    color: var(--primary);
     text-align: center;
-    font-size: 32px;
-    margin-bottom: 35px;
+    margin-bottom: 45px;
 }
+
+/* Flexbox Container */
 
 .container {
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
-    gap: 25px;
-    max-width: 1000px;
+    gap: 30px;
+    max-width: 1100px;
     margin: auto;
 }
 
@@ -113,97 +148,116 @@ h2 {
 
 .demo {
     background-color: var(--white);
-    width: 300px;
-    border-radius: 12px;
+    width: 310px;
+    border: 1px solid #E3DCCB;
+    border-radius: 8px;
     overflow: hidden;
     text-align: center;
-    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 5px 20px rgba(16, 41, 35, 0.06);
     transition: 0.3s;
 }
 
 .demo img {
     width: 100%;
-    height: 190px;
+    height: 200px;
     object-fit: cover;
     display: block;
 }
 
 .demo h3 {
+    font-family: var(--heading);
+    font-size: 25px;
+    font-weight: 500;
     color: var(--primary);
-    font-size: 21px;
-    margin: 20px 0 10px;
+    margin: 25px 0 12px;
 }
 
 .demo p {
-    padding: 0 20px 20px;
-    line-height: 1.6;
-    color: #666666;
+    font-size: 14px;
+    color: #626B64;
+    line-height: 1.8;
+    padding: 0 25px 25px;
 }
 
 .demo:hover {
-    transform: translateY(-6px);
-    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.18);
+    transform: translateY(-7px);
+    border-color: var(--gold);
+    box-shadow: 0 12px 30px rgba(16, 41, 35, 0.15);
 }
 
-/* Booking Form */
+/* Booking Section */
 
 #contact {
-    background-color: #E9EDF1;
+    background-color: #E5EBE2;
 }
 
 form {
     background-color: var(--white);
-    max-width: 450px;
+    max-width: 500px;
     margin: auto;
-    padding: 30px;
-    border-radius: 12px;
+    padding: 40px;
+    border: 1px solid var(--gold);
+    border-radius: 8px;
     display: flex;
     flex-direction: column;
-    gap: 12px;
+    gap: 15px;
 }
 
 label {
     color: var(--primary);
-    font-weight: bold;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 1px;
 }
 
 input,
 select {
-    padding: 12px;
     width: 100%;
-    border: 1px solid #CCCCCC;
-    border-radius: 5px;
+    padding: 14px;
+    background-color: var(--ivory);
+    border: 1px solid #D8D4C8;
+    border-radius: 4px;
+    font-family: var(--font);
     font-size: 14px;
+    color: var(--text);
 }
 
 input:focus,
 select:focus {
-    outline: 2px solid var(--secondary);
+    outline: 2px solid var(--gold);
 }
 
 button {
     background-color: var(--primary);
-    color: var(--white);
-    padding: 15px;
-    margin-top: 10px;
-    border: none;
-    border-radius: 6px;
+    color: var(--ivory);
+    font-family: var(--font);
+    padding: 17px;
+    margin-top: 15px;
+    border: 1px solid var(--primary);
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    text-transform: uppercase;
     cursor: pointer;
-    font-size: 16px;
+    transition: 0.3s;
 }
 
 button:hover {
-    background-color: var(--secondary);
+    background-color: var(--gold);
     color: var(--primary);
+    border-color: var(--gold);
 }
 
 /* Footer */
 
 footer {
     background-color: var(--primary);
-    color: var(--white);
+    color: var(--ivory);
     text-align: center;
-    padding: 15px;
+    padding: 25px;
+    font-size: 13px;
+    letter-spacing: 1px;
+    border-top: 1px solid var(--gold);
 }
 
 /* Responsive Design */
@@ -215,11 +269,27 @@ footer {
         gap: 20px;
     }
 
+    nav {
+        gap: 20px;
+    }
+
+    nav a {
+        font-size: 11px;
+    }
+
     .hero {
-        padding: 90px 20px;
+        padding: 110px 20px;
     }
 
     .hero h2 {
+        font-size: 36px;
+    }
+
+    .hero p {
+        font-size: 14px;
+    }
+
+    h2 {
         font-size: 32px;
     }
 
@@ -230,9 +300,14 @@ footer {
 
     .demo {
         width: 100%;
+        max-width: 400px;
     }
 
     section {
-        padding: 30px 20px;
+        padding: 40px 20px;
+    }
+
+    form {
+        padding: 25px;
     }
 }
