@@ -1,0 +1,12 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+
+.test {
+    background-color: rgb(78, 139, 13);
+    height: 300px;
+    width: 300px;
+    color: red;
+    padding: 10px 30px;
+}
