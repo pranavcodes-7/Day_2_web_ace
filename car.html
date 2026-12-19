@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoCare</title>
+    <link rel="stylesheet" href="car.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>AutoCare</h1>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <h2>Expert Care for Your Car</h2>
+        <p>Reliable repairs and professional maintenance.</p>
+        <a href="#contact" class="btn">Book a Service</a>
+    </section>
+
+    <section id="services">
+
+        <h2>Our Services</h2>
+
+        <div class="container">
+
+            <div class="demo">
+                <img src="https://images.unsplash.com/photo-1725289339928-06ee31684df5?w=600" alt="Car engine">
+                <h3>Engine Repair</h3>
+                <p>Engine inspection, diagnosis and repair.</p>
+            </div>
+
+            <div class="demo">
+                <img src="https://images.unsplash.com/photo-1615906655593-ad0386982a0f?w=600"
+                    alt="Mechanic servicing an engine">
+                <h3>Oil Change</h3>
+                <p>Engine oil and filter replacement.</p>
+            </div>
+
+            <div class="demo">
+                <img src="https://images.unsplash.com/photo-1733309730239-1d2b723eb807?w=600" alt="Car brake assembly">
+                <h3>Brake Service</h3>
+                <p>Brake inspection and replacement.</p>
+            </div>
+
+            <div class="demo">
+                <img src="https://images.unsplash.com/photo-1640621240876-9f5017e672db?w=600" alt="Car tyres">
+                <h3>Tyre Service</h3>
+                <p>Wheel alignment and tyre replacement.</p>
+            </div>
+
+            <div class="demo">
+                <img src="https://images.unsplash.com/photo-1597766321604-9de3ff9e93e2?w=600"
+                    alt="Battery jumper cables">
+                <h3>Battery Service</h3>
+                <p>Battery testing and replacement.</p>
+            </div>
+
+            <div class="demo">
+                <img src="https://images.unsplash.com/photo-1605164599894-ca98960d41b6?w=600" alt="Car wash">
+                <h3>Car Wash</h3>
+                <p>Interior and exterior cleaning.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="contact">
+
+        <h2>Book a Service</h2>
+
+        <form>
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="Enter your number" required>
+
+            <label for="car">Car Model</label>
+            <input type="text" id="car" name="car" placeholder="Enter your car model" required>
+
+            <label for="service">Select Service</label>
+
+            <select id="service" name="service" required>
+                <option value="">Choose a service</option>
+                <option>Engine Repair</option>
+                <option>Oil Change</option>
+                <option>Brake Service</option>
+                <option>Tyre Service</option>
+                <option>Battery Service</option>
+                <option>Car Wash</option>
+            </select>
+
+            <button type="submit">Book Now</button>
+        </form>
+
+    </section>
+
+    <footer>
+        <p>&copy; 2026 AutoCare. All Rights Reserved.</p>
+    </footer>
+
+</body>
+
+</html>
