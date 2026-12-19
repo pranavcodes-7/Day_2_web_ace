@@ -1,16 +1,71 @@
 body {
-    background-color: mistyrose;
     font-family: Arial, sans-serif;
-    text-align: left;
-    padding: 20px;
+    background-color: #f4f4f4;
+    color: #333333;
+    margin: 0;
+    padding: 0;
 }
 
-h1 {
-    color: darkred;
-    font-size: 40px;
+header {
+    background-color: #222222;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    margin: 10px;
+}
+
+nav {
+    margin-top: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+section {
+    background-color: white;
+    margin: 20px;
+    padding: 25px;
+    border-radius: 8px;
+}
+
+h2 {
+    color: #333333;
+    margin-top: 0;
 }
 
 p {
+    line-height: 1.6;
+}
+
+span {
+    display: inline-block;
+    background-color: #eeeeee;
+    padding: 10px;
+    margin: 5px;
+    border-radius: 5px;
+}
+
+li {
+    margin: 10px;
+}
+
+a {
+    color: #555555;
+}
+
+a:hover {
     color: red;
-    font-size: 20px;
+}
+
+footer {
+    background-color: #222222;
+    color: white;
+    text-align: center;
+    padding: 15px;
 }
