@@ -4,10 +4,10 @@ body {
 }
 
 .test {
-    background-color: rgb(78, 139, 13);
+    background-color: rgb(238, 208, 110);
     height: 300px;
     width: 300px;
-    color: red;
+    color: rgb(83, 4, 4);
     padding: 10px 30px;
     border: 5px solid rgb(114, 16, 116);
 }
@@ -24,7 +24,7 @@ input {
 button {
     padding: 5px 15px;
     margin: 5px;
-    background-color: purple;
+    background-color: rgb(111, 0, 255);
     color: white;
     border: none;
 }
