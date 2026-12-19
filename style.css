@@ -7,23 +7,13 @@ body {
 }
 
 header {
-    background-color: #242424;
+    background-color: #222222;
     color: white;
     text-align: center;
     padding: 30px;
 }
 
 header h1 {
-    margin: 10px;
-}
-
-nav {
-    margin-top: 20px;
-}
-
-nav a {
-    color: white;
-    text-decoration: none;
     margin: 10px;
 }
 
@@ -57,6 +47,7 @@ li {
 
 a {
     color: #555555;
+    text-decoration: none;
 }
 
 a:hover {
